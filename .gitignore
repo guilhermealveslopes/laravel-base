@@ -1,0 +1,99 @@
+# ===== LARAVEL =====
+
+# Dependências
+/node_modules
+/vendor
+
+# Arquivos de ambiente
+.env
+.env.backup
+.env.production
+.env.development
+.env.staging
+.env.testing
+
+# Laravel Storage
+/storage/*.key
+/storage/logs/
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/debugbar/
+/storage/app/public
+
+/public/vendor/
+# Laravel Public
+/public/hot
+/public/storage
+/public/build
+/public/css/app.css
+/public/js/app.js
+/public/mix-manifest.json
+/public/vendor/scribe
+
+# Laravel Cache
+/bootstrap/cache/*
+.phpunit.result.cache
+php_errors.log
+
+# Laravel Homestead
+Homestead.json
+Homestead.yaml
+Homestead.yml
+auth.json
+
+# Laravel IDE Helper
+_ide_helper.php
+_ide_helper_models.php
+.phpstorm.meta.php
+
+# Laravel Telescope
+/public/vendor/telescope
+
+# Laravel Vapor
+.vapor
+
+# Laravel Sail
+docker-compose.override.yml
+
+# Scribe / API Documentation
+.scribe/
+
+# Logs
+*.log
+npm-debug.log
+yarn-error.log
+
+# Lock files (opcional - comente se quiser commitar)
+package-lock.json
+composer.lock
+
+# Build artifacts
+/public/vendor
+
+# Testes
+/coverage
+/.phpunit.cache
+
+# Deployment
+/.dev
+/.history
+
+# Sistema Operacional
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*~
+.directory
+.Trash-*
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.swp

@@ -37,19 +37,17 @@
             <!-- SIDEBAR HEADER -->
             <div
                 :class="sidebarToggle ? 'justify-center' : 'justify-between'"
-                class="sidebar-header flex items-center gap-2 pt-8 pb-7"
+                class="sidebar-header flex items-center gap-2 pt-5 pb-4"
             >
-                <a href="{{ route('admin.dashboard') }}">
-                    <span class="logo" :class="sidebarToggle ? 'hidden' : ''">
-                        <img src="{{ asset('assets/img/logo.png') }}" alt="Logo" style="width: auto; height: 50px;" />
+                <a href="{{ route('admin.dashboard') }}" class="inline-flex items-center gap-3 text-gray-800 dark:text-white">
+                    <svg class="size-5 shrink-0 text-brand-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2.5 3 7v10l9 4.5 9-4.5V7l-9-4.5Z" />
+                        <path d="m3 7 9 4.5L21 7" />
+                        <path d="M12 11.5V21.5" />
+                    </svg>
+                    <span class="logo text-base font-semibold tracking-tight" :class="sidebarToggle ? 'hidden' : ''">
+                        Base Laravel
                     </span>
-                    <img
-                        class="logo-icon"
-                        :class="sidebarToggle ? 'xl:block' : 'hidden'"
-                        src="{{ asset('assets/img/logo.png') }}"
-                        alt="Logo"
-                        style="width: auto; height: 50px;"
-                    />
                 </a>
             </div>
             <!-- SIDEBAR HEADER -->
@@ -203,8 +201,13 @@
                             </button>
                             <!-- Hamburger Toggle BTN -->
 
-                            <a href="{{ route('admin.dashboard') }}" class="xl:hidden">
-                                <img src="{{ asset('assets/img/logo.png') }}" alt="Logo" style="width: auto; height: 50px;" />
+                            <a href="{{ route('admin.dashboard') }}" class="inline-flex items-center gap-2 text-gray-800 xl:hidden dark:text-white">
+                                <svg class="size-7 shrink-0 text-brand-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2.5 3 7v10l9 4.5 9-4.5V7l-9-4.5Z" />
+                                    <path d="m3 7 9 4.5L21 7" />
+                                    <path d="M12 11.5V21.5" />
+                                </svg>
+                                <span class="text-base font-semibold tracking-tight">Base Laravel</span>
                             </a>
                         </div>
 
